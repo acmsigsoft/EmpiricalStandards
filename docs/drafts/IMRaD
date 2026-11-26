@@ -1,0 +1,91 @@
+# The IMRaD Framework
+<standard name="Name of method">
+
+*<desc>IMRaD (Introduction and background; Methods; Results; Discussion and conclusion) is the general framework for organizing research papers</desc>*
+
+
+## Application 
+
+-   Applies to all empirical research papers
+-   Registered Reports and other proposals typically omit the Results section
+  
+## Principles
+Research papers should begin with introduction and background, then describe their methods, then present results, then discuss the results. 
+Research papers may have more than four headings; IMRaD is about order, not headings. 
+Related work may be part of the introduction, the discussion, or both.  
+Method and Results tend to be very specific while Introduction and Discussion tend to be broader in scope. 
+In qualitative research, "results" are more accurately referred to as "findings." 
+
+## Antipatterns 
+Common IMRaD violations include:
+-  previewing the results in Introduction and background
+-  describing the method in Introduction and background
+-  presenting a laundry list of prior studies instead of a concept-by-concept overview of ideas needed to understand the present work
+-  referring to the current study in the middle of describing related work (e.g. "our approach differs from Lee's because....")
+
+-  presenting methods and results in the same section
+-  describing participants, collected data, or sample sizes in methods
+-  describing how a method works in principle instead of describing how data was collected and analyzed in the study at hand 
+
+-  editorializing in the results section 
+-  citing previous reseaerch in the results section (typically to compare to current results)
+
+-  introducing new statistical procedures or qualitative analysis in Discussion
+-  restating the results in Discussion
+
+
+## Specific Attributes 
+
+### Essential Attributes 
+<checklist name="Essential">
+
+<intro>
+
+- [ ]	introduces the topic, motivates the research, and presents a research question (or problem, objective, etc.)
+- [ ]	defines key terms
+- [ ] avoids summarizing the results or contributions of the paper
+- [ ]	explains (with references) information needed to understand the paper
+- [ ] Organizes background concept-by-concept, citing references as it goes, rather than listing studies. 
+- [ ] shows awareness (with references) of seminal research in the area
+
+<method>
+
+- [ ]	provides details of data collection and analysis appropriate to the study type
+
+<results>
+
+- [ ]	presents the outcomes of the data analysis (e.g. data diagnostics, hypothesis test results; qualitative themes) 
+
+<discussion>
+
+- [ ] describes the implications and limitations of the study. 
+- [ ] summarizes the paper's contributionsthings you expect to see in the discussion section. 
+- [ ] if you want to quote a paper, include a citation like (Smith 2024) and add to suggested readings, OR use a footnote.<sup><a class="footnote footnote-ref">1</a></sup> 
+
+<other>
+  
+- [ ] things you expect, but aren't in a specific section
+- [ ] for everything listed in Essentail Attributes, you're saying if this is missing, reject the paper. 
+
+</checklist>
+
+
+## Examples of Acceptable Deviations 
+
+- weird edge cases where one of the essential attributes doesn't apply
+- try to include at least one such edge case
+
+
+    
+## Invalid Criticisms
+
+-   Contains section headings other than "Introduction", "Method", "Results" and "Discussion." IMRaD is about content and order, not the names of the sections.
+-   Related work section comes before/after Methods. Authors are free to describe related work wherever it best fits.
+
+## Suggested Readings 
+
+Smith, John. 2025. Paper name. *Proceedings of Conference*, Halifax, CA: ACM, Jan. 1-4. (From SE and elsewhere. Stick with the most important and helpful works, including your own if appropriate. Use ACM style.
+	
+---
+<footnote><sup><a class="footnote footnote-text">1</a></sup> Example of a footnote. All the text in this draft is just placeholders.</footnote><br>
+</standard>
